@@ -1,4 +1,5 @@
-resource_group_name  = "rg-demo-backend-fre96"
-storage_account_name = "stdemofre96"
-container_name       = "tfstate"
+hcl
+resource_group_name  = "rg-iac-backend-felles"
+storage_account_name = "stiacfellestisip"
+container_name       = "tfstate-markus-frengen"
 use_azuread_auth     = true
